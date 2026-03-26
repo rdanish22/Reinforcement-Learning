@@ -12,6 +12,6 @@ Frameworks: Built using Python, leveraging libraries for deep reinforcement lear
 
 Results
 
-Survival Increase: The PPO+RND configuration significantly improved exploration, increasing the agent's average survival time from 5 seconds to over 370 seconds.
+Survival Increase: The PPO+RND configuration significantly improved exploration, increasing the agent's average survival time from 5 seconds to over 280 seconds.
 
 Exploration: The agent successfully navigated complex, sparse-reward rooms that traditional RL agents often fail to exit
